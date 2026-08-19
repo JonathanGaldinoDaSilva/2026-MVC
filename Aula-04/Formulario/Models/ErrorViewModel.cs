@@ -1,4 +1,4 @@
-namespace formularios.Models;
+namespace Formulario.Models;
 
 public class ErrorViewModel
 {

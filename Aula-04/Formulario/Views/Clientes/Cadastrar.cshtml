@@ -1,0 +1,121 @@
+@model MVC2026.Cliente
+@{
+    ViewData["Title"] = "Cadastro de Clientes";
+}
+
+<div class="container">
+
+    <h1 class="text-center mt-3 fw-bold">Cadastro de Cliente</h1>
+    
+    <form action="#" method="get">
+        <div class="row">
+            <div class="col-3">
+                <label asp-for="Id">Código</label>
+                <input type="number" 
+                        class="form-control" 
+                        placeholder="Código do Cliente..." 
+                        asp-for="Id">
+
+            </div>
+            <div class="col-3">
+                <label asp-for="Nome">Nome Completo</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Nome Completo..." 
+                        asp-for="Nome">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="UF">UF</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual a sua Unidade..." 
+                        asp-for="Nome">
+            </div>
+            
+            <div class="col-3">
+                <label asp-for="Bairro">Bairro</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual o seu Bairro..." 
+                        asp-for="Nome">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="Cidade">Cidade</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual a sua Cidade..." 
+                        asp-for="Cidade">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="CEP">CEP</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual o seu CEP..." 
+                        asp-for="CEP">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="Endereco">Endereço</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual o seu endereço..." 
+                        asp-for="Endereco">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="CPF">CPF</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual o seu CPF..." 
+                        asp-for="CPF">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="Email">Email</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual o seu email..." 
+                        asp-for="Email">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="Celular">Celular</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual o seu Celular..." 
+                        asp-for="Celular">
+            </div>
+
+            <div class="col-3">
+                <label asp-for="DataNascimento">Data de nascimento</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Qual a sua Data de nascimento..." 
+                        asp-for="DataNascimento">
+            </div>
+
+            
+
+            <div class="col-3">
+                <label asp-for="Observacao">Observacao</label>
+                <input type="text" 
+                        class="form-control" 
+                        placeholder="Observações..." 
+                        asp-for="Observacao">
+            </div>
+
+            <div class="row mt-5">
+                <div class="col text-center">
+                    <input type="reset" value="Limpar" class="w-50 btn btn-outline-secondary"/>
+                </div>
+                <div class="col text-center">
+                    <input type="submit" value="Enviar" class="w-50 btn btn-primary" />
+                </div>
+            </div>
+        </div>
+    </form>
+
+</div>

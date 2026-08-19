@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using formularios.Models;
+using Formulario.Models;
 
-namespace formularios.Controllers;
+namespace Formulario.Controllers;
 
 public class HomeController : Controller
 {
